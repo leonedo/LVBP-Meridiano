@@ -943,7 +943,8 @@ if (hay('himno nacional')) {
     // blanca, el mismo aire que deja la bandera a la izquierda (llegaba a 36).
     const pais = rename(d, '.nombrejugador', 'texto').t.d.k[0].s; // la clase quedó del bateador
     if (pais.t !== ' REPUBLICA BOLIVARIANA DE VENEZUELA' || pais.j !== 0) throw new Error('himno: el texto del país cambió');
-    pais.t = pais.t.trim();
+    // Y llega sin la tilde: REPÚBLICA (Leon, 2026-12-04). La League Gothic trae la Ú.
+    pais.t = pais.t.trim().replace('REPUBLICA', 'REPÚBLICA');
     pais.ps[0] += ESPACIO_HIMNO;
     pais.sz[0] = 613.34;
     // HIMNO NACIONAL: llegaba alineado a la izquierda desde la x 610, en una pestaña negra que va de

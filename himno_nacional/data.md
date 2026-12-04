@@ -35,7 +35,7 @@ exactly. Send `""` to leave the box empty (the white bar shows behind it).
 ```json
 {
   "titulo": "HIMNO NACIONAL",
-  "texto": "REPUBLICA BOLIVARIANA DE VENEZUELA",
+  "texto": "REPÚBLICA BOLIVARIANA DE VENEZUELA",
   "bandera": "images/venezuela.jpg"
 }
 ```
@@ -52,12 +52,12 @@ exactly. Send `""` to leave the box empty (the white bar shows behind it).
 ## Text layers
 
 `texto` and `titulo` are box text: a longer string shrinks to fit instead of overflowing. `texto`
-fits about 40 characters at the design size (`REPUBLICA BOLIVARIANA DE VENEZUELA` is 34) and
+fits about 40 characters at the design size (`REPÚBLICA BOLIVARIANA DE VENEZUELA` is 34) and
 `titulo` about 40 (`HIMNO NACIONAL` is 14), centered in the black tab; longer goes smaller, in one line.
 
 | Class | Default text |
 |-------|-------------|
-| `texto` | REPUBLICA BOLIVARIANA DE VENEZUELA (the white bar) |
+| `texto` | REPÚBLICA BOLIVARIANA DE VENEZUELA (the white bar) |
 | `titulo` | HIMNO NACIONAL (the black tab) |
 | `meridianotv` | MERIDIANO TELEVISION (the spaced-out curtain, only visible during the entry, frames 0–26; two layers, one key) |
 
