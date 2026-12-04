@@ -79,7 +79,7 @@ defecto; las de
 `prevenido`, del 2026-10-07; las de `final`, del 2026-10-10; las de `placa_juego`, del
 2026-10-24, con la caja del VS; las de `parcial`, `parcial_equipos.png` del 2026-10-07 y `parcial.png` del 2026-10-21,
 con la publicidad por defecto; las de `duelo_lanzadores`, del 2026-10-24, con la foto de ejemplo en
-`duelo_lanzadores.png`; las de `himno_nacional`, del 2026-10-26, sacadas de CasparCG 2.5.1: `himno_nacional_variantes.png`
+`duelo_lanzadores.png`; las de `himno_nacional`, del 2026-10-26 (`himno_nacional.png`, del 2026-12-04, con REPÚBLICA), sacadas de CasparCG 2.5.1: `himno_nacional_variantes.png`
 muestra minúsculas, textos largos, una bandera de otra proporción, una ruta que no carga y `""`; las de
 `posiciones`, del 2026-10-28, con `posiciones_equipos.png` en 8 casos que ponen cada equipo en las 8 filas); las de `arbitros`, del 2026-11-04: `arbitros_variantes.png` muestra minúsculas, un nombre largo, `""` y otro título; la de
 `zonacaliente`, del 2026-11-03, la pausa con el ejemplo de su `data.md`, renderizada por software en
@@ -326,7 +326,7 @@ Cada export de AE trae los nombres crudos y hay que repetir la preparación. Bus
   los equipos con las cajas del export y `lh` 1.2 del cuerpo (traían 0.01); en `duelo_lanzadores`,
   los nombres y los valores con las cajas del export, y los rótulos (de punto) a cajas de 228, 10
   px de aire a cada lado en la columna del centro; en `himno_nacional`, `texto` sin el espacio con
-  que llega adelante (` REPUBLICA…`) y la caja corrida ese ancho (7.234: el texto del diseño queda en
+  que llega adelante (` REPUBLICA…`, sin tilde: el defecto pasa a REPÚBLICA, Leon, 2026-12-04) y la caja corrida ese ancho (7.234: el texto del diseño queda en
   el mismo píxel), terminando a 57 px del final de la barra blanca, el aire que deja la bandera
   (613.34), y `titulo` centrado en la pestaña negra (Leon, 2026-10-26: llegaba alineado a la izquierda desde la x 610 y un título corto quedaba corrido), con la caja a 10 px de cada borde (400.36; llegaba 31 px afuera). Los anchos de nombre dejan el mismo aire a los dos lados.
 - **`defensiva_lateral`** no está en `prep.js`: es el export del 2026-09-26 ya preparado
